@@ -1,0 +1,15 @@
+Station Name,City,State,Latitude,Longitude,Operator,Usage Type,Connector Type,Power (kW),Open Time,Close Time
+Near Campus EV Point,Chennai,Tamil Nadu,12.9716,80.0478,Ather,Public,CCS,50,00:00,23:59
+City Center EV Hub,Chennai,Tamil Nadu,12.9352,80.1587,ChargeZone,Public,CCS,60,08:00,22:00
+Inner Ring Road Station,Chennai,Tamil Nadu,12.9900,80.2000,TNEB,Public,Type2,22,06:00,23:00
+OMR Midway Charger,Chennai,Tamil Nadu,12.9000,80.2500,Relux,Public,CCS,50,00:00,23:59
+OMR South EV Hub,Chennai,Tamil Nadu,12.8500,80.2600,Ather,Public,CCS,60,07:00,21:00
+Siruseri IT Park Charger,Chennai,Tamil Nadu,12.8200,80.2200,ChargeZone,Public,CCS,60,09:00,18:00
+Kelambakkam Highway Charger,Kelambakkam,Tamil Nadu,12.7800,80.2300,TNEB,Public,Type2,22,00:00,23:59
+Thiruporur Highway EV Hub,Thiruporur,Tamil Nadu,12.7200,80.1800,Statiq,Public,CCS,60,08:00,20:00
+Chengalpattu EV Station,Chengalpattu,Tamil Nadu,12.6900,79.9800,ChargeZone,Public,CCS,50,00:00,23:59
+Villupuram EV SuperHub,Villupuram,Tamil Nadu,11.9400,79.5000,Relux,Public,CCS,120,00:00,23:59
+Navalur EV Station,Chennai,Tamil Nadu,12.8450,80.2270,ChargeZone,Public,CCS,60,07:00,23:00
+Sholinganallur Hub,Chennai,Tamil Nadu,12.9005,80.2272,Statiq,Public,CCS,120,00:00,23:59
+Perungudi EV Point,Chennai,Tamil Nadu,12.9600,80.2400,Tata,Public,CCS,60,08:00,22:00
+Tambaram Fast Charger,Chennai,Tamil Nadu,12.9249,80.1000,TNEB,Public,CCS,50,06:00,23:00
